@@ -4,6 +4,8 @@ This project tests whether the effect of exit velocity and launch angle on home 
 
 **Key result:** in the spline logistic model, home run probability is most sensitive to launch angle in San Diego to right field, Boston to left, and Cleveland to right. Peak sensitivity is about +0.34 to +0.39 home run probability per degree in the most sensitive region of the EV × LA grid. The ranking of 90 park–direction combinations is in [`data/processed/park_sensitivity_ranking.csv`](data/processed/park_sensitivity_ranking.csv).
 
+**Article (in Korean):** a write-up of this project is on [Naver Blog](https://blog.naver.com/lgtwinstwin/224209706745).
+
 ## Research question
 
 Wall height and fence distance differ by park and by field. Given the same exit velocity, does a small change in launch angle matter more in some park–direction combinations than others, for example to left field at Fenway Park?
