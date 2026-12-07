@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+.venv/
+.venv_shap/
+
+# Python caches and build artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+
+# Local settings and secrets
+.env
+.env.*
+.runtime/
+.claude/
+
+# Local AI-agent instructions (workspace-specific)
+AGENTS.md
+CLAUDE.md
+
+# Large input data that is not redistributed
+data/raw/pa_data.csv
+data/raw/pa_preprocessed.csv
+data/raw/pa_preprocessed_2.csv
+*.parquet

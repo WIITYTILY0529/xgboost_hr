@@ -1,0 +1,14 @@
+# Windows dependencies: project metadata and direct imports.
+ipykernel
+joblib
+matplotlib
+numpy
+pandas
+pandas<3
+pybaseball
+pytest
+scikit-learn
+scipy
+seaborn
+shap
+xgboost
