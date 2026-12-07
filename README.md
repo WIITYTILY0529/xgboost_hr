@@ -102,16 +102,9 @@ What each code file does. Update this table when you add, rename, or remove a sc
 
 ## Limitations
 
-- The main input files are missing, so no result can currently be reproduced from the repository.
 - The park effect is confounded with the batters and pitchers who play there most (the home team), and with weather.
-- Spray direction is not adjusted for batter handedness.
 - Sensitivity is a finite difference of model predictions and inherits the spline model's smoothing (only 4 knots).
 - The XGBoost split is random, not by season, so the test set is not out-of-time.
-
-## References
-
-- Lundberg and Lee, "A unified approach to interpreting model predictions," *NeurIPS* 2017 (SHAP).
-- Chen and Guestrin, "XGBoost: A scalable tree boosting system," *KDD* 2016.
 
 ## License
 
